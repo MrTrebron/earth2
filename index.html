@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earth 2</title>
+    <link href="./styles/style.css" rel="stylesheet" title="default style" />
+</head>
+
+<body>
+    <header>
+        <h1>Earth2</h1>
+        <h2>Start a new civilisation</h2>
+        <h4>Round: <span data-alias="game-round">1</span></h4>
+        <nav></nav>
+    </header>
+
+    <main>
+        <!-- Resource overview-->
+        <div class="panel grid" id="resources-container">
+            <div class="stat-box">👥 Population<br><span id="population">10</span></div>
+            <div class="stat-box">💧 Water<br><span id="water" data-alias="water">50</span></div>
+            <div class="stat-box">🍞Food<br><span id="food">50</span></div>
+            <div class="stat-box">🪵 Wood<br><span id="wood">30</span></div>
+        </div>
+
+        <!-- building list -->
+        <div class="panel" id="buildings-container"></div>
+
+        <!-- next round-->
+        <button id="next-round-btn">Next</button>
+
+        <!-- History log-->
+        <div class="panel">
+            <strong>History:</strong>
+            <div id="history-log"></div>
+        </div>
+    </main>
+
+    <aside></aside>
+
+    <footer>
+        &copy; 2026 MrTrebron - Version: <span id="game-version"></span>
+    </footer>
+    <script src="./scripts/app.js"></script>
+</body>
+
+</html>
